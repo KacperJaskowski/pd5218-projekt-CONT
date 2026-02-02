@@ -1,6 +1,4 @@
 # Raport z projektu
-Projekt to dwa kontenery: FastQC (analiza) i Nginx (wyświetlanie). Działają jako automatyczna linia produkcyjna.
-
 ## Workflow
 1. Kontener fastqc pobiera plik z folderu input, analizuje go i wyniki wrzuca do wolumenu (wspólnego dysku w Dockerze).
 2. Po analizie kontener wyłącza się, żeby oszczędzić zasoby komputera
@@ -125,3 +123,4 @@ server {
     }
 }
 ```
+
